@@ -1,0 +1,6 @@
+data/
+modele_distilbert/
+out/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
